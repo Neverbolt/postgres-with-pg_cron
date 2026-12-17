@@ -4,7 +4,7 @@ An `amd64` image derived from the official `postgres:14`, with `pg_cron`, `pgvec
 
 **Unraid Repository:** `ghcr.io/neverbolt/postgres-with-pg_cron:14`
 
-GitHub Actions checks the upstream `postgres:14` image daily at 05:23 UTC and rebuilds when its digest changes. Dockerfile and workflow changes also trigger a build. A fresh PostgreSQL instance must start and create all three extensions in a smoke test before the new image is published. Unraid can check the GHCR tag for updates. VectorChord is pinned at 1.1.1, so new VectorChord releases require an intentional Dockerfile update.
+GitHub Actions checks the upstream `postgres:14` image daily at 05:24 UTC and rebuilds when its digest changes. Dockerfile and workflow changes also trigger a build. A fresh PostgreSQL instance must start and create all three extensions in a smoke test before the new image is published. Unraid can check the GHCR tag for updates. VectorChord is pinned at 1.1.1, so new VectorChord releases require an intentional Dockerfile update.
 
 ## Preserve an existing database
 
