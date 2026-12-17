@@ -2,7 +2,7 @@ name: Publish PostgreSQL 14 with pg_cron and VectorChord
 
 on:
   schedule:
-    - cron: '23 5 * * *'
+    - cron: '24 5 * * *'
   push:
     branches: [main]
     paths:
